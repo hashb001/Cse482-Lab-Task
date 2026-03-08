@@ -1,0 +1,122 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+    color:#333;
+}
+
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#222;
+    color:white;
+    padding:15px 40px;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    padding:8px 12px;
+}
+
+nav ul li a:hover{
+    background:#00aaff;
+    border-radius:5px;
+}
+
+.active{
+    background:#00aaff;
+    border-radius:5px;
+}
+
+/* Hero Section */
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background:#00aaff;
+    color:white;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+/* About */
+
+.about{
+    padding:40px;
+    text-align:center;
+}
+
+
+
+.travel{
+    width:90%;
+    margin:auto;
+    padding:40px 0;
+}
+
+.page-title{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:40px;
+}
+
+
+
+.destination{
+    display:flex;
+    align-items:center;
+    margin-bottom:60px;
+    gap:40px;
+}
+
+.destination img{
+    width:60%;
+    height:450px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.destination-text{
+    width:40%;
+}
+
+.destination-text h2{
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.destination-text p{
+    font-size:18px;
+    line-height:1.6;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+footer a{
+    color:#00aaff;
+}   
